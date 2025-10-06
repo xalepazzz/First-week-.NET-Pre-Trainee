@@ -72,7 +72,7 @@ namespace firstweek1
                         Console.WriteLine("Неизвестная операция");
                         break;
                 }
-                Console.WriteLine("\nНажмите ESC для выхода или любую другую клавишу для продолжения...");
+                Console.WriteLine("\nНажмите ESC для выхода либо любую другую клавишу для проделжения");
                 if (Console.ReadKey(true).Key == ConsoleKey.Escape)
                 {
                     Console.WriteLine("\nВыход из калькулятора...");

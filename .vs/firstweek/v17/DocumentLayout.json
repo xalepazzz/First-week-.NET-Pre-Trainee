@@ -32,23 +32,10 @@
               "RelativeDocumentMoniker": "firsrweek\\Calulator.cs",
               "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Calulator.cs",
               "RelativeToolTip": "firsrweek\\Calulator.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAowD0AAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowEoAAABlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-05T18:31:25.603Z",
               "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
-              "RelativeDocumentMoniker": "firsrweek\\Program.cs",
-              "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
-              "RelativeToolTip": "firsrweek\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T18:16:39.478Z",
               "EditorCaption": ""
             },
             {
@@ -61,7 +48,21 @@
               "RelativeToolTip": "firsrweek\\Program.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T16:38:33.145Z"
+              "WhenOpened": "2025-10-05T16:38:33.145Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
+              "RelativeDocumentMoniker": "firsrweek\\Program.cs",
+              "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
+              "RelativeToolTip": "firsrweek\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:46:47.158Z",
+              "EditorCaption": ""
             }
           ]
         }
