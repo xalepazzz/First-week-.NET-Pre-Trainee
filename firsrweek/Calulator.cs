@@ -1,6 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
+using System.Runtime.Remoting.Messaging;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -8,52 +10,74 @@ namespace firstweek1
 {
     public static class Calulator
     {
+        public static float GetNumber(string num) 
+
+        {
+            float result;
+           
+            while (!float.TryParse(num.Replace(".", ","), out result ))
+            {
+                Console.Write("Ошибка! Введите число: ");
+                num = Console.ReadLine();
+            }
+
+            return result;
+
+        }
+
         public static void Calculate()
         {
-            float a, b;
-            char operation;
+            Console.WriteLine("Калькулятор запущен:");
 
-            Console.Write("Введите первое число: ");
-            while (!float.TryParse(Console.ReadLine(), out a))
-            {
-                Console.Write("Ошибка! Введите число: ");
-            }
-
-            Console.Write("Введите действие (+, -, *, / ): ");
             while (true)
             {
-                string input = Console.ReadLine();
-                if (input == "+" || input == "-" || input == "*" || input == "/")
+               
+
+                float a, b;
+                char operation;
+
+                Console.Write("Введите первое число: ");
+                a = GetNumber(Console.ReadLine());
+
+                Console.Write("Введите действие (+, -, *, / ): ");
+                while (true)
                 {
-                    operation = Convert.ToChar(input);
-                    break;
-                }
-                else
-                {                   
-                    Console.Write("Ошибка! Введите действие: ");
-                }
-            }
-
-            Console.Write("Введите второе число: ");
-            while (!float.TryParse(Console.ReadLine(), out b))
-            {
-                Console.Write("Ошибка! Введите число: ");
-            }
-
-            switch (operation)
-            {
-                case '+': Console.WriteLine(a + b); break;
-                case '-': Console.WriteLine(a - b); break;
-                case '*': Console.WriteLine(a * b); break;
-                case '/':
-                    if (b != 0)
-                        Console.WriteLine(a / b);
+                    string input = Console.ReadLine();
+                    if (input == "+" || input == "-" || input == "*" || input == "/")
+                    {
+                        operation = Convert.ToChar(input);
+                        break;
+                    }
                     else
-                        Console.WriteLine("На ноль делить нельзя");
+                    {
+                        Console.Write("Ошибка! Введите действие: ");
+                    }
+                }
+
+                Console.Write("Введите второе число: ");
+                b = GetNumber(Console.ReadLine());
+
+                switch (operation)
+                {
+                    case '+': Console.WriteLine(a + b); break;
+                    case '-': Console.WriteLine(a - b); break;
+                    case '*': Console.WriteLine(a * b); break;
+                    case '/':
+                        if (b != 0)
+                            Console.WriteLine(a / b);
+                        else
+                            Console.WriteLine("На ноль делить нельзя");
+                        break;
+                    default:
+                        Console.WriteLine("Неизвестная операция");
+                        break;
+                }
+                Console.WriteLine("\nНажмите ESC для выхода или любую другую клавишу для продолжения...");
+                if (Console.ReadKey(true).Key == ConsoleKey.Escape)
+                {
+                    Console.WriteLine("\nВыход из калькулятора...");
                     break;
-                default:
-                    Console.WriteLine("Неизвестная операция");
-                    break;
+                }
             }
         }
     }

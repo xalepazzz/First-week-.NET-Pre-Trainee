@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\arkad\\source\\repos\\firsrweek\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firsrweek.csproj|c:\\users\\arkad\\source\\repos\\firsrweek\\firsrweek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firstweek1.csproj|c:\\users\\arkad\\source\\repos\\firsrweek\\firsrweek\\calulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firstweek1.csproj|solutionrelative:firsrweek\\calulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firstweek1.csproj|c:\\users\\arkad\\source\\repos\\firsrweek\\firsrweek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firstweek1.csproj|solutionrelative:firsrweek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firsrweek.csproj|C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firsrweek.csproj|solutionrelative:firsrweek\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firsrweek.csproj|c:\\users\\arkad\\source\\repos\\firsrweek\\firsrweek\\calulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firsrweek.csproj|solutionrelative:firsrweek\\calulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firsrweek.csproj|c:\\users\\arkad\\source\\repos\\firsrweek\\firsrweek\\asyncwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6E5C4113-7B13-43BD-97D1-C6E815DC4DC3}|firsrweek\\firsrweek.csproj|solutionrelative:firsrweek\\asyncwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,46 +22,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AsyncWork.cs",
-              "DocumentMoniker": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\AsyncWork.cs",
-              "RelativeDocumentMoniker": "firsrweek\\AsyncWork.cs",
-              "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\AsyncWork.cs",
-              "RelativeToolTip": "firsrweek\\AsyncWork.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Calulator.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Calulator.cs",
+              "RelativeDocumentMoniker": "firsrweek\\Calulator.cs",
+              "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Calulator.cs*",
+              "RelativeToolTip": "firsrweek\\Calulator.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:33:11.968Z",
+              "WhenOpened": "2025-10-05T18:31:25.603Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Calulator.cs",
-              "DocumentMoniker": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Calulator.cs",
-              "RelativeDocumentMoniker": "firsrweek\\Calulator.cs",
-              "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Calulator.cs",
-              "RelativeToolTip": "firsrweek\\Calulator.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAgwDgAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T16:39:42.628Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
               "RelativeDocumentMoniker": "firsrweek\\Program.cs",
               "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
               "RelativeToolTip": "firsrweek\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T16:38:33.145Z",
+              "WhenOpened": "2025-10-06T18:16:39.478Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
+              "RelativeDocumentMoniker": "firsrweek\\Program.cs",
+              "ToolTip": "C:\\Users\\arkad\\source\\repos\\firsrweek\\firsrweek\\Program.cs",
+              "RelativeToolTip": "firsrweek\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T16:38:33.145Z"
             }
           ]
         }

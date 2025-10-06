@@ -1,0 +1,8 @@
+C:\Users\arkad\source\repos\firsrweek\firsrweek\bin\Debug\firsrweek.exe.config
+C:\Users\arkad\source\repos\firsrweek\firsrweek\bin\Debug\firsrweek.exe
+C:\Users\arkad\source\repos\firsrweek\firsrweek\bin\Debug\firsrweek.pdb
+C:\Users\arkad\source\repos\firsrweek\firsrweek\obj\Debug\firstweek1.csproj.AssemblyReference.cache
+C:\Users\arkad\source\repos\firsrweek\firsrweek\obj\Debug\firsrweek.exe.config
+C:\Users\arkad\source\repos\firsrweek\firsrweek\obj\Debug\firstweek1.csproj.CoreCompileInputs.cache
+C:\Users\arkad\source\repos\firsrweek\firsrweek\obj\Debug\firsrweek.exe
+C:\Users\arkad\source\repos\firsrweek\firsrweek\obj\Debug\firsrweek.pdb
