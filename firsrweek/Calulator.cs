@@ -4,6 +4,7 @@ using System.Globalization;
 using System.Linq;
 using System.Runtime.Remoting.Messaging;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 
 namespace firstweek1
@@ -13,8 +14,14 @@ namespace firstweek1
         public static float GetNumber(string num) 
 
         {
+            CultureInfo culture = new CultureInfo("ru-RU");
+            CultureInfo.DefaultThreadCurrentCulture = culture;
+            CultureInfo.DefaultThreadCurrentUICulture = culture;
+            Thread.CurrentThread.CurrentCulture = culture;
+            Thread.CurrentThread.CurrentUICulture = culture;
+
             float result;
-           
+          
             while (!float.TryParse(num.Replace(".", ","), out result ))
             {
                 Console.Write("Ошибка! Введите число: ");

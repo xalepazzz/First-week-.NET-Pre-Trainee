@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Threading;
@@ -12,7 +13,9 @@ namespace firstweek1
     {
         static void Main(string[] args)
         {
-                Calulator.Calculate();
+            
+
+            Calulator.Calculate();
         }
     }
 }
